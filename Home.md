@@ -1,1 +1,1 @@
-Welcome to the universal-boilerplate wiki!
+This boilerplate is all about react, redux, universal (isomorphic) and hot reloading
