@@ -1,1 +1,0 @@
-This boilerplate is all about react, redux, universal (isomorphic) and hot reloading
